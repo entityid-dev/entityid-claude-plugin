@@ -1,11 +1,11 @@
 ---
 name: find-duplicates
-description: Finds the records in a CSV or TSV file that describe the same customer, supplier, company, person or product, also where they are spelled differently, and builds one golden record for each, with EntityID. Use when the user wants to find or remove duplicates, deduplicate or dedupe a list, clean the duplicates out of an export from a CRM, an ERP or a shop, merge duplicate contacts or accounts, fuzzy match the names in a list, or asks for entity resolution or golden records. Not needed where the duplicates are exact copies of whole rows.
+description: Finds the records in a CSV or TSV file that describe the same customer, supplier, company, person or product, also where they are spelled differently, and builds one golden record for each, with EntityID. Use when the user wants to find or remove duplicates, deduplicate or dedupe a list, clean the duplicates out of an export from a CRM, an ERP or a shop, merge duplicate contacts, donors, members or accounts, build a master list, find which rows are the same person or company, fuzzy match the names in a list, or asks for entity resolution, record linkage or golden records. Not needed where the duplicates are exact copies of whole rows, or to compare two names once.
 ---
 
 # Find the duplicates in a list
 
-EntityID compares the records of a table by a rule set, says which records describe the same real thing, and builds one golden record for each. Every tool named here is one of the EntityID connector's. Where none of them is available, the connector is not connected: tell the user to connect EntityID, and stop.
+EntityID compares the records of a table by a rule set, says which records describe the same real thing, and builds one golden record for each. Every tool named here is one of the EntityID connector's. Where none of them is available, the connector is not connected: tell the user to connect EntityID, in Claude Code by running /mcp and signing in to EntityID's server, and elsewhere under Connectors on the plugin's page, then to ask again; and stop.
 
 ## When it fits
 

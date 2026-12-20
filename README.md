@@ -1,10 +1,18 @@
 # EntityID
 
-EntityID finds the records in your tables that describe the same real thing, such as a person, a company or a product, and builds one golden record for each. It works on one list that has duplicates in it, and on two lists that share no key.
+Your CRM export has the same customer three times, spelled three ways. Two supplier lists from two systems share no ID. A donor list has the same people under old and new addresses. EntityID finds the records that describe the same real thing, such as a person, a company or a product, and builds one clean record for each, called a golden record. It is also known as deduplication, record linkage or entity resolution.
 
 ## Use it
 
-Ask Claude to find the duplicates in a customer, supplier or product list, or to match two lists whose names are spelled differently. Claude opens an EntityID project and gets your CSV files into it. Where Claude can run commands on your computer, as in Claude Code and Cowork, it sends a file itself. Otherwise it gives you a link to EntityID's upload page, where you add the file in your browser.
+Ask Claude in your own words, for example:
+
+- "Find the duplicate customers in this export and give me one row per customer."
+- "Which suppliers in this file are already in our ERP list? The names never match exactly."
+- "Merge these two contact lists into one master list."
+- "Why were these two records merged?"
+- "How reliable is the matching? Show me some pairs to check."
+
+Claude opens an EntityID project and gets your CSV files into it. Where Claude can run commands on your computer, as in Claude Code and Cowork, it sends a file itself. Otherwise it gives you a link to EntityID's upload page, where you add the file in your browser.
 
 Claude then profiles the columns, proposes matching rules, shows what they would merge, and applies nothing until you agree. You judge pairs of records, and EntityID estimates from your answers how good the rules are. The results are written as files of the project, which you download from EntityID's files page.
 
@@ -14,6 +22,14 @@ The plugin holds three skills. Each tells Claude the order of its steps and when
 - `match-two-lists`: two files, to a file that says which rows belong together.
 - `review-matches`: why two records match, how good the matching is, and the pairs EntityID is unsure about.
 
+## When you do not need it
+
+- The duplicates are exact copies of whole rows: removing them needs no matching rules.
+- Two files share a key, such as a customer number, that an exact join matches.
+- You want to compare two names once, or clean up text without matching records.
+
+Claude handles these without EntityID.
+
 ## What EntityID adds to Claude's own code
 
 Claude can also write code of its own to compare the records of a file. EntityID gives you these besides:
@@ -21,7 +37,7 @@ Claude can also write code of its own to compare the records of a file. EntityID
 - **The same result.** The same rule set on the same files gives the same result, within one engine version.
 - **An estimate of quality from your answers.** You judge pairs of records, Claude records only your answers, and EntityID estimates precision and recall, with their intervals, from them.
 - **Golden records by rule.** Each value of a golden record is chosen from the records of its entity by the rule set's survivorship rules, which say which value wins in each field.
-- **Rule sets kept as versions.** Each rule set you agree to apply is kept as a numbered version of the project.
+- **Rule sets kept as versions.** Each rule set you agree to apply is kept as a numbered version of the project, and runs again on next month's export.
 
 ## Data
 
@@ -44,13 +60,17 @@ The tools cannot pay for anything, publish anything or change who may use your a
 
 ## Install and connect
 
-In Claude Code 2.1.275 or later, one line installs the plugin:
+**Claude on the web and the desktop app.** Add the plugin from the directory, or add this repository as a marketplace: Plugins > Add > Add marketplace, `entityid-dev/entityid-claude-plugin`. Then connect EntityID under Connectors on the plugin's page.
+
+**Claude Code** 2.1.275 or later:
 
 ```
 /plugin install entityid --marketplace entityid-dev/entityid-claude-plugin
 ```
 
-The first time Claude calls EntityID, sign in with your e-mail address and the six-digit code it sends you, and allow the connection. A new address gets an account.
+Then run `/mcp`, choose EntityID's server and sign in.
+
+To sign in, enter your e-mail address and the six-digit code EntityID sends to it, and allow the connection. A new address gets an account. In a Team or Enterprise organization, an Owner adds the connector for the organization, and each member then signs in with their own address.
 
 ## Licence
 

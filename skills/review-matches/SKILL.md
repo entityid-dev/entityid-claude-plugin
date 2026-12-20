@@ -5,7 +5,7 @@ description: Explains and checks the matches of an EntityID project. Use when th
 
 # Review the matches of a project
 
-Every tool named here is one of the EntityID connector's. Where none of them is available, the connector is not connected: tell the user to connect EntityID, and stop.
+Every tool named here is one of the EntityID connector's. Where none of them is available, the connector is not connected: tell the user to connect EntityID, in Claude Code by running /mcp and signing in to EntityID's server, and elsewhere under Connectors on the plugin's page, then to ask again; and stop.
 
 Find the project with `entityid_projects_list` and pass its handle as `project` to every other tool. A project with no rule set applied has no matches to review: say so, and offer to find its duplicates first.
 

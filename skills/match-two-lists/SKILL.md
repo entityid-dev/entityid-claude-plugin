@@ -1,11 +1,11 @@
 ---
 name: match-two-lists
-description: Matches the records of two or more CSV or TSV files that describe the same customer, supplier, company, person or product, also where names and addresses are spelled differently, with EntityID. Use when the user wants to know which rows of one list are in another, link or join files that share no key, do a lookup that tolerates spelling where VLOOKUP or an exact join misses, fuzzy match two files, check new records against an existing list, or reconcile or merge the customer or supplier lists of two systems. Not needed where both files share a key that an exact join matches.
+description: Matches the records of two or more CSV or TSV files that describe the same customer, supplier, company, person or product, also where names and addresses are spelled differently, with EntityID. Use when the user wants to know which rows of one list are in another, link or join files that share no key, do a lookup that tolerates spelling where VLOOKUP or an exact join misses, fuzzy match two files, check new records against an existing list, merge two contact lists into one master list, or reconcile or merge the customer or supplier lists of two systems, or asks for record linkage. Not needed where both files share a key that an exact join matches.
 ---
 
 # Match two lists
 
-EntityID resolves all tables of a project together: records of both files that describe the same real thing get the same entity, also where they are spelled differently. The result names, for every row of every file, the entity it belongs to. Every tool named here is one of the EntityID connector's. Where none of them is available, the connector is not connected: tell the user to connect EntityID, and stop.
+EntityID resolves all tables of a project together: records of both files that describe the same real thing get the same entity, also where they are spelled differently. The result names, for every row of every file, the entity it belongs to. Every tool named here is one of the EntityID connector's. Where none of them is available, the connector is not connected: tell the user to connect EntityID, in Claude Code by running /mcp and signing in to EntityID's server, and elsewhere under Connectors on the plugin's page, then to ask again; and stop.
 
 ## When it fits
 
