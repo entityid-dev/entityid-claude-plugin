@@ -1,6 +1,6 @@
 # EntityID
 
-Your CRM export has the same customer three times, spelled three ways. Two supplier lists from two systems share no ID. A donor list has the same people under old and new addresses. EntityID finds the records that describe the same real thing, such as a person, a company or a product, and builds one clean record for each, called a golden record. It is also known as deduplication, record linkage or entity resolution.
+Your CRM export has the same customer three times, spelled three ways. Two supplier lists from two systems share no ID. A donor list has the same people under old and new addresses. Three systems each keep their own customer list, and next month's sign-ups have to join the cleaned list without new duplicates. EntityID finds the records that describe the same real thing, such as a person, a company or a product, and builds one clean record for each, called a golden record. It is also known as deduplication, record linkage or entity resolution.
 
 ## Use it
 
@@ -8,7 +8,8 @@ Ask Claude in your own words, for example:
 
 - "Find the duplicate customers in this export and give me one row per customer."
 - "Which suppliers in this file are already in our ERP list? The names never match exactly."
-- "Merge these two contact lists into one master list."
+- "Bring the customer lists of our CRM, our ERP and our shop together into one master list."
+- "Add this month's sign-ups to our cleaned customer list, and tell me which are new."
 - "Why were these two records merged?"
 - "How reliable is the matching? Show me some pairs to check."
 
@@ -16,10 +17,11 @@ Claude opens an EntityID project and gets your CSV files into it. Where Claude c
 
 Claude then profiles the columns, proposes matching rules, shows what they would merge, and applies nothing until you agree. You judge pairs of records, and EntityID estimates from your answers how good the rules are. The results are written as files of the project, which you download from EntityID's files page.
 
-The plugin holds three skills. Each tells Claude the order of its steps and when to ask you:
+The plugin holds four skills. Each tells Claude the order of its steps and when to ask you:
 
 - `find-duplicates`: one list, from the file to the golden records.
-- `match-two-lists`: two files, to a file that says which rows belong together.
+- `match-lists`: two, three or more files, to a file that says which rows belong together.
+- `merge-new-records`: a new file into a list EntityID already resolved, saying which new records are known and which are new.
 - `review-matches`: why two records match, how good the matching is, and the pairs EntityID is unsure about.
 
 ## When you do not need it

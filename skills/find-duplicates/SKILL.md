@@ -28,10 +28,6 @@ Where the duplicates are exact copies of whole rows, say that removing them need
 9. **Write the results.** `entityid_export` writes the golden records as a file of the project. `entityid_download_link` gives the page the user fetches it from: give the link, and no content of the file.
 10. **Say what can follow.** Offer to look at the pairs EntityID is unsure about, or to run the same rules on a later export. When the user is done with the project, `entityid_session_end` ends its session; the files and the saved work stay.
 
-## A later export of the same list
-
-Work in the same project. `entityid_rules_current` shows the rule set that is applied. Get the new file in and wait until it is read, as in steps 2 and 3. Then `entityid_run` resolves all records of the project again with the applied rule set. Have the user check pairs and write the results as in steps 8 and 9. The rules change only by a new proposal the user agreed to.
-
 ## Rules that hold throughout
 
 - Apply nothing the user has not agreed to. A proposal the user has not seen described is not agreed.
