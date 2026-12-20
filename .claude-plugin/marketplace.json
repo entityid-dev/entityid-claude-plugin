@@ -1,0 +1,15 @@
+{
+  "name": "entityid",
+  "description": "EntityID's plugin for Claude: find duplicate records in CSV files, match two lists that share no key, and build golden records.",
+  "owner": {
+    "name": "By FX GmbH",
+    "url": "https://app.entityid.dev/"
+  },
+  "plugins": [
+    {
+      "name": "entityid",
+      "source": "./",
+      "description": "Find duplicate records in your CSV files, match two lists that share no key, and build one golden record for each customer, supplier or product."
+    }
+  ]
+}

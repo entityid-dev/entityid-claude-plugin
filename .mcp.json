@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "entityid": {
+      "type": "http",
+      "url": "https://app.entityid.dev/mcp"
+    }
+  }
+}
