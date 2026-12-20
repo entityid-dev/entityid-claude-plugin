@@ -31,6 +31,17 @@ Your files go to EntityID's storage: from your browser, or, where Claude sends a
 
 Claude sees counts, scores, the names of your files and columns, and the values of your records as your tables hold them. The values of a column EntityID flags as possibly holding payment card numbers, identification numbers or health data stay masked.
 
+## What the tools can do in your account
+
+The plugin connects Claude to EntityID's server, whose tools act in your EntityID account and nowhere else. Besides reading your projects, files and results, they can:
+
+- **Send a file to EntityID.** `entityid_upload_begin` and `entityid_upload_complete` send a file from the computer or the sandbox Claude runs in to EntityID's storage. `entityid_file_add` has EntityID fetch a file that a chat hands over, from the address the chat gives.
+- **Delete.** `entityid_project_delete` deletes a project with all its files and results. `entityid_file_delete` deletes one file, or stops its upload. Both are marked for Claude as steps that need your confirmation.
+- **Change your results.** `entityid_decide_apply` applies a proposed rule set, which replaces the rules in force and the results made with them. `entityid_decide_reject` drops a proposal. `entityid_decide_link` joins or separates two entities. `entityid_quality_record_labels` records your answer for a pair of records, in place of an earlier answer for the same pair.
+- **Stop work.** `entityid_cancel` cancels a call that is running, and what it did is lost. `entityid_session_end` ends the project's session; what it holds beyond the work it saved is lost.
+
+The tools cannot pay for anything, publish anything or change who may use your account.
+
 ## Install and connect
 
 In Claude Code 2.1.275 or later, one line installs the plugin:
