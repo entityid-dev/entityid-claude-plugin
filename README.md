@@ -60,15 +60,9 @@ The tools cannot pay for anything, publish anything or change who may use your a
 
 ## Install and connect
 
-**Claude on the web and the desktop app.** Add the plugin from the directory, or add this repository as a marketplace: Plugins > Add > Add marketplace, `entityid-dev/entityid-claude-plugin`. Then connect EntityID under Connectors on the plugin's page.
+**Claude on the web and the desktop app.** Add the plugin from the directory, or add this repository as a marketplace: Plugins > Add > Add marketplace, entityid-dev/entityid-claude-plugin. Then connect EntityID under Connectors on the plugin's page.
 
-**Claude Code** 2.1.275 or later:
-
-```
-/plugin install entityid --marketplace entityid-dev/entityid-claude-plugin
-```
-
-Then run `/mcp`, choose EntityID's server and sign in.
+**Claude Code** 2.1.275 or later: install EntityID from the plugin directory with /plugin, or add this repository, entityid-dev/entityid-claude-plugin, as a marketplace and install it from there. Then run /mcp, choose EntityID's server and sign in.
 
 To sign in, enter your e-mail address and the six-digit code EntityID sends to it, and allow the connection. A new address gets an account. In a Team or Enterprise organization, an Owner adds the connector for the organization, and each member then signs in with their own address.
 
