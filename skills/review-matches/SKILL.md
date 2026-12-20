@@ -15,7 +15,7 @@ Find the project with `entityid_projects_list` and pass its handle as `project` 
 
 ## Why two records were merged, or kept apart
 
-Call `entityid_explain` with the pair, each record named as a picked pair names it. Say which conditions carried the decision, in the user's words for the columns. With an entity's id from an earlier answer, it shows how the fields agree inside that entity.
+Call `entityid_explain` with the pair. A record is named by its table and its row, as the description of `entityid_explain` says and as a picked pair names it. Where the user names the records by what they hold, such as a person's name, and no earlier answer names them: where you hold the file the table was read from, find their rows there; otherwise ask the user which rows of the file they are, or show picked pairs and let the user choose. Ask with `response_format` set to `detailed`, and check by the values it gives that these are the records the user meant before you explain anything. Say which conditions carried the decision, in the user's words for the columns. With an entity's id from an earlier answer, it shows how the fields agree inside that entity.
 
 ## The pairs EntityID is unsure about
 
