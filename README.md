@@ -6,7 +6,7 @@ Your CRM export has the same customer three times, spelled three ways. Two suppl
 
 Ask Claude in your own words, for example:
 
-- "Find the duplicate customers in this export and give me one row per customer."
+- "Find the duplicate contacts in this HubSpot export and give me one row per contact."
 - "Which suppliers in this file are already in our ERP list? The names never match exactly."
 - "Bring the customer lists of our CRM, our ERP and our shop together into one master list."
 - "Add this month's sign-ups to our cleaned customer list, and tell me which are new."
@@ -15,7 +15,7 @@ Ask Claude in your own words, for example:
 
 Claude opens an EntityID project and gets your CSV files into it. Where Claude can run commands on your computer, as in Claude Code and Cowork, it sends a file itself. Otherwise it gives you a link to EntityID's upload page, where you add the file in your browser.
 
-Claude then profiles the columns, proposes matching rules, shows what they would merge, and applies nothing until you agree. You judge pairs of records, and EntityID estimates from your answers how good the rules are. The results are written as files of the project, which you download from EntityID's files page.
+Claude then profiles the columns, proposes matching rules, shows what they would merge, and applies nothing until you agree. You judge pairs of records, and EntityID estimates from your answers how good the rules are. The results are written as files of the project, which you download from EntityID's files page: one clean record for each real thing, and the mapping of every row to it, to merge back into your CRM after review. The rules you agreed to are kept, and run again on next month's export.
 
 The plugin holds four skills. Each tells Claude the order of its steps and when to ask you:
 

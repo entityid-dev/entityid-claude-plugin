@@ -9,7 +9,7 @@
     {
       "name": "entityid",
       "source": "./",
-      "description": "Find duplicate records in your CSV files, match two lists that share no key, and build one golden record for each customer, supplier or product."
+      "description": "Find duplicates in customer, supplier and contact lists, match lists that share no ID, add new records to a cleaned list, and build one clean record for each real thing."
     }
   ]
 }

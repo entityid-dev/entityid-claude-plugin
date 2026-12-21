@@ -1,6 +1,6 @@
 ---
 name: find-duplicates
-description: Finds the records in a CSV or TSV file that describe the same customer, supplier, company, person or product, also where they are spelled differently, and builds one golden record for each, with EntityID. Use when the user wants to find or remove duplicates, deduplicate or dedupe a list, clean the duplicates out of an export from a CRM, an ERP or a shop, merge duplicate contacts, donors, members or accounts, build a master list, find which rows are the same person or company, fuzzy match the names in a list, or asks for entity resolution, record linkage or golden records. Not needed where the duplicates are exact copies of whole rows, or to compare two names once.
+description: Finds the records in a CSV or TSV file that describe the same customer, supplier, company, person or product, also where they are spelled differently, and builds one golden record for each, with EntityID. Use when the user wants to find or remove duplicates, deduplicate or dedupe a list, clean the duplicates out of an export from a CRM such as HubSpot or Salesforce, an ERP or a shop, merge duplicate contacts, donors, members or accounts, build a master list, find which rows are the same person or company, fuzzy match the names in a list, or asks for entity resolution, record linkage or golden records. Not needed where the duplicates are exact copies of whole rows, or to compare two names once.
 ---
 
 # Find the duplicates in a list
